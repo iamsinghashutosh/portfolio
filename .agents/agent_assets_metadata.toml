@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "NVwx1zcrO9htiLc-quv1k"
+uri = "file://artifacts/portfolio/public/profile.png"
+type = "image"
+title = "Professional developer portrait"
+
+[[generated]]
+id = "34agn6T70lQw-HJsiBXjo"
+uri = "file://artifacts/portfolio/public/hero-bg.png"
+type = "image"
+title = "Abstract modern tech background"
